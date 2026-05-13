@@ -1,0 +1,82 @@
+[
+	{
+		"id": 1,
+		"nome": "Akira",
+		"idade": 4,
+		"genero": "Fêmea",
+		"imagem": "https://images.pexels.com/photos/35299061/pexels-photo-35299061.jpeg",
+		"tipo": "Lobo das neves",
+		"comidaFavorita": "Lebre ártica",
+		"adotado": false
+	},
+	{
+		"id": 2,
+		"nome": "Balto",
+		"idade": 6,
+		"genero": "Macho",
+		"imagem": "https://images.pexels.com/photos/35609503/pexels-photo-35609503.jpeg",
+		"tipo": "Lobo marrom",
+		"comidaFavorita": "Alce",
+		"adotado": false
+	},
+	{
+		"id": 3,
+		"nome": "Rex",
+		"idade": 3,
+		"genero": "Macho",
+		"imagem": "https://images.pexels.com/photos/9783611/pexels-photo-9783611.jpeg",
+		"tipo": "Lobo doméstico",
+		"comidaFavorita": "Ração premium",
+		"adotado": false
+	},
+	{
+		"id": 4,
+		"nome": "Luna",
+		"idade": 5,
+		"genero": "Fêmea",
+		"imagem": "https://images.pexels.com/photos/36549472/pexels-photo-36549472.jpeg",
+		"tipo": "Lobo árido",
+		"comidaFavorita": "Coelho do deserto",
+		"adotado": false
+	},
+	{
+		"id": 5,
+		"nome": "Ghost",
+		"idade": 2,
+		"genero": "Macho",
+		"imagem": "https://images.pexels.com/photos/35299061/pexels-photo-35299061.jpeg",
+		"tipo": "Lobo das neves",
+		"comidaFavorita": "Salmão",
+		"adotado": false
+	},
+	{
+		"id": 6,
+		"nome": "Maya",
+		"idade": 7,
+		"genero": "Fêmea",
+		"imagem": "https://images.pexels.com/photos/35609503/pexels-photo-35609503.jpeg",
+		"tipo": "Lobo marrom",
+		"comidaFavorita": "Cervo",
+		"adotado": false
+	},
+	{
+		"id": 7,
+		"nome": "Salsicha",
+		"idade": 4,
+		"genero": "Macho",
+		"imagem": "https://images.pexels.com/photos/9783611/pexels-photo-9783611.jpeg",
+		"tipo": "Lobo doméstico",
+		"comidaFavorita": "Petiscos de carne",
+		"adotado": false
+	},
+	{
+		"id": 8,
+		"nome": "Sahara",
+		"idade": 5,
+		"genero": "Fêmea",
+		"imagem": "https://images.pexels.com/photos/36549472/pexels-photo-36549472.jpeg",
+		"tipo": "Lobo árido",
+		"comidaFavorita": "Pequenos roedores",
+		"adotado": false
+	}
+]

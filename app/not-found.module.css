@@ -1,0 +1,36 @@
+.main {
+	min-height: 90vh;
+	display: flex;
+    flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	color: #667eea;
+    text-align: center;
+}
+
+.title {
+	font-size: 3rem;
+	font-weight: bold;
+	margin-bottom: 1rem;
+}
+
+.message {
+	font-size: 1.25rem;
+	margin-bottom: 2rem;
+	opacity: 0.8;
+}
+
+.link {
+	background: white;
+	padding: 1rem 2rem;
+	border-radius: 8px;
+	font-weight: 600;
+	transition:
+        transform 0.3s ease-in-out,
+        box-shadow 0.3s ease-in-out;
+
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+}
